@@ -1,0 +1,8 @@
+{
+  "name": "Brilho Final - Limpeza Pós-Obra Premium",
+  "description": "Site profissional e sofisticado para serviços de limpeza pós-obra com foco em conversão e autoridade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

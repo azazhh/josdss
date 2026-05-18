@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-primary-navy: #0A192F;
+  --color-secondary-gold: #C5A059;
+  --color-accent-blue: #112240;
+  --color-soft-white: #F8F9FA;
+  --color-whatsapp-green: #25D366;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-primary-navy antialiased selection:bg-secondary-gold/30;
+  }
+}
+
+.glass-morphism {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C5A059 0%, #E2C275 100%);
+}
+
+.green-gradient {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+}
+
+.navy-gradient {
+  background: linear-gradient(135deg, #0A192F 0%, #112240 100%);
+}
